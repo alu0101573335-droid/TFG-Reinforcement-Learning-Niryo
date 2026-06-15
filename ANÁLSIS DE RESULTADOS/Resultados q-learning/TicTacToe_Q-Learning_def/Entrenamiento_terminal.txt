@@ -1,0 +1,12 @@
+Iniciando entrenamiento por 100000 episodios...
+Ep 10000/100000 | Epsilon: 0.61 | Estados conocidos: 4316 | Valor Inicio: 0.317
+Ep 20000/100000 | Epsilon: 0.37 | Estados conocidos: 4442 | Valor Inicio: 0.685
+Ep 30000/100000 | Epsilon: 0.22 | Estados conocidos: 4465 | Valor Inicio: 0.756
+Ep 40000/100000 | Epsilon: 0.14 | Estados conocidos: 4468 | Valor Inicio: 0.784
+Ep 50000/100000 | Epsilon: 0.08 | Estados conocidos: 4470 | Valor Inicio: 0.781
+Ep 60000/100000 | Epsilon: 0.05 | Estados conocidos: 4471 | Valor Inicio: 0.792
+Ep 70000/100000 | Epsilon: 0.05 | Estados conocidos: 4472 | Valor Inicio: 0.768
+Ep 80000/100000 | Epsilon: 0.05 | Estados conocidos: 4472 | Valor Inicio: 0.786
+Ep 90000/100000 | Epsilon: 0.05 | Estados conocidos: 4472 | Valor Inicio: 0.783
+Ep 100000/100000 | Epsilon: 0.05 | Estados conocidos: 4473 | Valor Inicio: 0.779
+Entrenamiento completado. Modelo guardado en qtable.pkl.
