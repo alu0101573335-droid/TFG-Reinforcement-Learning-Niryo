@@ -58,48 +58,21 @@ Códigos definitivos TFG/
 ├── ENTRENAMIENTO DE ALGOTIMOS/         # Código de entrenamiento de los tres agentes
 │   │
 │   ├── TicTacToe_Q-Learning_def/
-│   │   ├── environment.py              # Entorno Gymnasium single-agent para Q-Learning
-│   │   ├── train.py                    # Clase QLearningAgent + bucle de 100 000 episodios
-│   │   └── play.py                     # Juego interactivo humano vs agente entrenado
 │   │
 │   ├── TicTacToe_PPO (OLD STACK)_def/
-│   │   ├── environment.py              # TicTacToe(MultiAgentEnv) con obs Box(9,)
-│   │   ├── train.py                    # PPOConfig Old Stack, 90 iteraciones, checkpoint cada 30
-│   │   ├── play_vs_agent.py            # Juego interactivo vs agente PPO
 │   │
 │   └── TictacToe_DQN_def/
-│       ├── environment.py              # TicTacToe(MultiAgentEnv) con obs Dict (obs + mask)
-│       ├── train.py                    # TorchMaskedActions + DQNConfig Old Stack, 900 iters
-│       └── play.py                     # Juego interactivo vs agente DQN con Q-values visibles
 │
 ├── ANÁLSIS DE RESULTADOS/             # Evaluación cuantitativa y herramientas de análisis
 │   │
 │   ├── Resultados q-learning/
 │   │   └── TicTacToe_Q-Learning_def/
-│   │       ├── environment.py
-│   │       ├── train.py
-│   │       ├── play_tabla.py           # Muestra cuadrícula de Q-values antes de cada turno
-│   │       ├── evaluacion_aleatorio.py # 1000 partidas vs oponente aleatorio
-│   │       ├── evaluacion_perfecto.py  # 1000 partidas vs oponente heurístico
-│   │       ├── evaluacion_minimax.py   # 1000 partidas vs Minimax (perfecto)
 │   │
 │   ├── Resultados PPO/
 │   │   └── TicTacToe_PPO (OLD STACK)_def/
-│   │       ├── environment.py
-│   │       ├── train.py
-│   │       ├── play_tabla.py              # Muestra distribución Softmax de probabilidades
-│   │       ├── evaluacion_aleatorio.py    # 1000 partidas vs oponente aleatorio
-│   │       ├── evaluacion_heuristico.py   # 1000 partidas vs oponente heurístico
-│   │       └── evaluacion_minimax.py      # 1000 partidas vs Minimax (perfecto)
 │   │
 │   └── Resultados DQN/
 │       └── TictacToe_DQN_def/
-│           ├── environment.py
-│           ├── train.py
-│           ├── play_tabla.py            # Juego interactivo con agente
-│           ├── evaluacion_aleatorio.py  # 1000 partidas vs oponente aleatorio
-│           ├── evaluacion_heuristica.py # 1000 partidas vs oponente heurístico
-│           └──evaluacion_minimax.py     # 1000 partidas vs Minimax
 │
 └── IMPLEMENTACIÓN NIRYO/              # Despliegue físico con el robot Niryo Ned2
     │
